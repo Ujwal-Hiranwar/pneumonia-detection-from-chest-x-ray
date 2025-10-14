@@ -1,0 +1,8 @@
+names:
+  0: normal
+  1: pneumonia
+nc: 2
+path: /home/ujwalhiranwar/Documents/pneumonia-detection-project/data/processed
+test: images/test
+train: images/train
+val: images/val

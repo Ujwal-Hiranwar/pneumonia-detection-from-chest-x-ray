@@ -1,0 +1,83 @@
+# Project Configuration
+
+project:
+  name: "Pneumonia Detection"
+  version: "1.0.0"
+  seed: 42
+
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  models: "models"
+  outputs: "outputs"
+
+data:
+  total_images: 100
+  image_size: 640
+  train_split: 0.70
+  val_split: 0.15
+  test_split: 0.15
+  classes:
+    - "normal"
+    - "pneumonia"
+
+preprocessing:
+  image_format: "png"
+  target_size: [640, 640]
+  normalize_mean: [0.485, 0.456, 0.406]
+  normalize_std: [0.229, 0.224, 0.225]
+  
+augmentation:
+  enabled: true
+  rotation_range: 15
+  flip_horizontal: true
+  brightness_range: [0.8, 1.2]
+  zoom_range: [0.9, 1.1]
+
+lung_segmentation:
+  enabled: true
+  method: "unet"  # Options: unet, threshold, none
+  
+models:
+  densenet121:
+    input_size: 640
+    num_classes: 2
+    pretrained: true
+
+# Add to existing config.yaml
+
+training:
+  # Classification training
+  epochs: 50
+  batch_size: 8
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  optimizer: 'adamw'  # adamw, sgd, adam
+  scheduler: 'cosine'  # cosine, plateau, step
+  loss: 'focal'  # focal, weighted_ce, cross_entropy
+  
+  # Early stopping
+  early_stopping:
+    enabled: true
+    patience: 10
+    min_delta: 0.001
+  
+  # Model checkpointing
+  save_best: true
+  save_frequency: 10
+  
+  # YOLO training
+  yolo:
+    epochs: 100
+    img_size: 640
+    batch_size: 8
+    confidence_threshold: 0.25
+    iou_threshold: 0.45
+
+attention:
+  type: 'se'  # se, cbam, none
+  reduction: 16
+
+multi_scale:
+  enabled: true
+  scales: [512, 640, 768]
