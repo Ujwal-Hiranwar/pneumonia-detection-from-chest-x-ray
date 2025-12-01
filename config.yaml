@@ -1,0 +1,82 @@
+attention:
+  reduction: 16
+  type: se
+augmentation:
+  brightness_range:
+  - 0.8
+  - 1.2
+  enabled: true
+  flip_horizontal: true
+  rotation_range: 15
+  zoom_range:
+  - 0.9
+  - 1.1
+data:
+  classes:
+  - normal
+  - pneumonia
+  image_size: 640
+  test_split: 0.15
+  total_images: 100
+  train_split: 0.7
+  val_split: 0.15
+lung_segmentation:
+  enabled: true
+  method: unet
+models:
+  densenet121:
+    input_size: 640
+    num_classes: 2
+    pretrained: true
+  yolov8:
+    input_size: 640
+    model_size: n
+multi_scale:
+  enabled: true
+  scales:
+  - 512
+  - 640
+  - 768
+paths:
+  models: models
+  outputs: outputs
+  processed_data: data/processed
+  raw_data: data/raw
+preprocessing:
+  image_format: png
+  normalize_mean:
+  - 0.485
+  - 0.456
+  - 0.406
+  normalize_std:
+  - 0.229
+  - 0.224
+  - 0.225
+  target_size:
+  - 640
+  - 640
+project:
+  name: Pneumonia Detection
+  seed: 42
+  version: 1.0.0
+training:
+  batch_size: 4
+  early_stopping:
+    enabled: true
+    min_delta: 0.001
+    patience: 10
+  epochs: 50
+  learning_rate: 0.0001
+  loss: focal
+  optimizer: adamw
+  save_best: true
+  save_frequency: 10
+  scheduler: cosine
+  weight_decay: 0.0001
+  yolo:
+    batch_size: 4
+    confidence_threshold: 0.25
+    epochs: 100
+    img_size: 640
+    iou_threshold: 0.45
+    project_name: pneumonia-yolov8-training

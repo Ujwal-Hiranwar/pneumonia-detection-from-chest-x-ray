@@ -1,0 +1,16 @@
+filename,filepath,class,label
+01f0f4bf-e678-430e-b43d-2968e2c4976c.png,data/raw/normal/01f0f4bf-e678-430e-b43d-2968e2c4976c.png,normal,0
+00436515-870c-4b36-a041-de91049b9ab4.png,data/raw/pneumonia/00436515-870c-4b36-a041-de91049b9ab4.png,pneumonia,1
+01be392f-a46d-4aef-a57e-9cd1a80dd47e.png,data/raw/pneumonia/01be392f-a46d-4aef-a57e-9cd1a80dd47e.png,pneumonia,1
+009482dc-3db5-48d4-8580-5c89c4f01334.png,data/raw/normal/009482dc-3db5-48d4-8580-5c89c4f01334.png,normal,0
+01f4cd36-caa1-480f-9d8c-92e80cf7b197.png,data/raw/normal/01f4cd36-caa1-480f-9d8c-92e80cf7b197.png,normal,0
+0174c4bb-28f5-41e3-a13f-a396badc18bd.png,data/raw/pneumonia/0174c4bb-28f5-41e3-a13f-a396badc18bd.png,pneumonia,1
+01a5594f-e5d4-4f7a-b79d-3f57559fe37b.png,data/raw/normal/01a5594f-e5d4-4f7a-b79d-3f57559fe37b.png,normal,0
+00322d4d-1c29-4943-afc9-b6754be640eb.png,data/raw/normal/00322d4d-1c29-4943-afc9-b6754be640eb.png,normal,0
+01ef449e-d493-4db2-9162-d83c69f90f40.png,data/raw/normal/01ef449e-d493-4db2-9162-d83c69f90f40.png,normal,0
+01b15f07-1149-4ff8-9756-bc821e41b97c.png,data/raw/normal/01b15f07-1149-4ff8-9756-bc821e41b97c.png,normal,0
+01538c3b-3de9-4fbb-95a8-732235821bbf.png,data/raw/normal/01538c3b-3de9-4fbb-95a8-732235821bbf.png,normal,0
+010ccb9f-6d46-4380-af11-84f87397a1b8.png,data/raw/pneumonia/010ccb9f-6d46-4380-af11-84f87397a1b8.png,pneumonia,1
+03edb5ed-9e76-4abe-bc35-7bc95fea7e6a.png,data/raw/pneumonia/03edb5ed-9e76-4abe-bc35-7bc95fea7e6a.png,pneumonia,1
+0100515c-5204-4f31-98e0-f35e4b00004a.png,data/raw/pneumonia/0100515c-5204-4f31-98e0-f35e4b00004a.png,pneumonia,1
+00aecb01-a116-45a2-956c-08d2fa55433f.png,data/raw/pneumonia/00aecb01-a116-45a2-956c-08d2fa55433f.png,pneumonia,1
